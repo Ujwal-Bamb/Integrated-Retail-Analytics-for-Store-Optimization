@@ -1,0 +1,32 @@
+[
+  {
+    "area": "Inventory & Demand Planning",
+    "finding": "The XGBoost forecasting model achieved a test WAPE of 7.62% (MAE $1,199, RMSE $2,547). Lagged sales (1\u20134 weeks, 52-week) and rolling averages are the strongest demand predictors.",
+    "recommendation": "Adopt weekly rolling-horizon forecasts at the Store-Department level to set safety-stock buffers 1\u20132 weeks ahead, prioritizing high-volume departments before seasonal ramps."
+  },
+  {
+    "area": "Holiday & Seasonal Staffing",
+    "finding": "Holiday weeks show +7.84% higher average store weekly sales than non-holiday weeks (Mann-Whitney p=2.59e-02), with peak chain demand occurring in month 12 (peak week 2010-12-24: $80,931,416).",
+    "recommendation": "Pre-stage inventory and schedule temporary floor/checkout staffing in pre-holiday weeks (especially ahead of Thanksgiving and December), while scaling back shifts in low-demand months (month 1)."
+  },
+  {
+    "area": "Store Tiering & Format Strategy",
+    "finding": "Store types A, B, and C differ significantly in weekly sales (Kruskal-Wallis p=0.00e+00), and K-Means segmentation identified 2 distinct store tiers (silhouette=0.477) driven by store size, sales per sq. ft., and holiday sensitivity.",
+    "recommendation": "Tailor assortment depth and promotional budgets by store cluster rather than applying a uniform chain-wide allocation: maximize replenishment frequency for Tier 1 flagship stores and focus on high-velocity core SKUs in smaller Type C/compact stores."
+  },
+  {
+    "area": "Cross-Department Merchandising",
+    "finding": "Department-level weekly sales co-movement analysis across 69 departments found strong positive co-movement (e.g., Dept 90 & Dept 92, r=0.97).",
+    "recommendation": "Coordinate promotional calendars, end-cap displays, and replenishment schedules for strongly co-moving departments so stockouts in one department do not dampen traffic in paired categories."
+  },
+  {
+    "area": "Anomaly Monitoring & Returns Auditing",
+    "finding": "Anomaly detection flagged 313 unusual store-weeks (4.86%), separating expected holiday/promotional spikes from unusual drops, and identified 1285 negative department-week entries (returns/accounting adjustments).",
+    "recommendation": "Exclude negative return/adjustment entries from raw demand baselines and route non-holiday anomalous drops to store operations for rapid root-cause checks (stockouts, local disruptions, or POS reporting delays)."
+  },
+  {
+    "area": "Promotional & External Factor Tracking",
+    "finding": "Weeks with recorded markdowns average $1,067,415 per store vs. $1,035,628 without markdowns, though macroeconomic variables (CPI, Unemployment, Fuel Price) show modest direct correlation and reflect regional/seasonal confounding.",
+    "recommendation": "Evaluate markdown ROI using controlled store-level A/B tests rather than raw historical averages, and monitor local unemployment and fuel-price shifts as regional context for store-tier budgeting."
+  }
+]

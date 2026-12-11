@@ -1,0 +1,98 @@
+{
+  "total_store_weeks": 6435,
+  "total_anomalous_store_weeks": 313,
+  "anomaly_rate_pct": 4.86,
+  "category_breakdown": {
+    "Expected Holiday Spike": 130,
+    "Promotional / Markdown Spike": 96,
+    "Unusual High-Demand Week": 81,
+    "Unusual Sales Drop": 6
+  },
+  "record_level_negative_sales_count": 1285,
+  "record_level_negative_sales_min": -4988.94,
+  "record_level_zero_sales_count": 73,
+  "top_5_positive_anomalies": [
+    {
+      "Store": 45,
+      "Date": "2010-12-24",
+      "Weekly_Sales": 1682862.03,
+      "Store_Robust_Z": 15.37658823390776,
+      "Holiday_Name": "Non-Holiday",
+      "Anomaly_Category": "Unusual High-Demand Week"
+    },
+    {
+      "Store": 34,
+      "Date": "2010-12-24",
+      "Weekly_Sales": 1620748.25,
+      "Store_Robust_Z": 15.29284571844289,
+      "Holiday_Name": "Non-Holiday",
+      "Anomaly_Category": "Unusual High-Demand Week"
+    },
+    {
+      "Store": 34,
+      "Date": "2011-12-23",
+      "Weekly_Sales": 1593655.96,
+      "Store_Robust_Z": 14.675008092471085,
+      "Holiday_Name": "Non-Holiday",
+      "Anomaly_Category": "Promotional / Markdown Spike"
+    },
+    {
+      "Store": 29,
+      "Date": "2010-12-24",
+      "Weekly_Sales": 1130926.79,
+      "Store_Robust_Z": 14.263551928324755,
+      "Holiday_Name": "Non-Holiday",
+      "Anomaly_Category": "Unusual High-Demand Week"
+    },
+    {
+      "Store": 22,
+      "Date": "2010-12-24",
+      "Weekly_Sales": 1962445.04,
+      "Store_Robust_Z": 14.215441674297312,
+      "Holiday_Name": "Non-Holiday",
+      "Anomaly_Category": "Unusual High-Demand Week"
+    }
+  ],
+  "top_5_negative_anomalies": [
+    {
+      "Store": 18,
+      "Date": "2011-09-02",
+      "Weekly_Sales": 540922.94,
+      "Store_Robust_Z": -5.323466859885923,
+      "Holiday_Name": "Non-Holiday",
+      "Anomaly_Category": "Unusual Sales Drop"
+    },
+    {
+      "Store": 37,
+      "Date": "2011-12-30",
+      "Weekly_Sales": 451327.61,
+      "Store_Robust_Z": -3.8413694918477863,
+      "Holiday_Name": "Christmas",
+      "Anomaly_Category": "Unusual Sales Drop"
+    },
+    {
+      "Store": 30,
+      "Date": "2011-09-02",
+      "Weekly_Sales": 369722.32,
+      "Store_Robust_Z": -3.6416944670003586,
+      "Holiday_Name": "Non-Holiday",
+      "Anomaly_Category": "Unusual Sales Drop"
+    },
+    {
+      "Store": 30,
+      "Date": "2011-09-09",
+      "Weekly_Sales": 370897.82,
+      "Store_Robust_Z": -3.579060407674637,
+      "Holiday_Name": "Labor Day",
+      "Anomaly_Category": "Unusual Sales Drop"
+    },
+    {
+      "Store": 43,
+      "Date": "2011-12-30",
+      "Weekly_Sales": 505405.85,
+      "Store_Robust_Z": -3.187510140788774,
+      "Holiday_Name": "Christmas",
+      "Anomaly_Category": "Unusual Sales Drop"
+    }
+  ]
+}

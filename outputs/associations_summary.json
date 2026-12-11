@@ -1,0 +1,109 @@
+{
+  "methodology_note": "Individual transaction or basket data is not present in this dataset. Associations reflect Pearson correlation of weekly sales across store-weeks, not customer-level market-basket co-occurrence.",
+  "departments_analyzed": 69,
+  "total_pairs_evaluated": 2346,
+  "top_10_positive_pairs": [
+    {
+      "Dept_A": 90,
+      "Dept_B": 92,
+      "Pearson_Corr": 0.9717263265630791
+    },
+    {
+      "Dept_A": 90,
+      "Dept_B": 91,
+      "Pearson_Corr": 0.968796439748055
+    },
+    {
+      "Dept_A": 24,
+      "Dept_B": 33,
+      "Pearson_Corr": 0.9654733960895427
+    },
+    {
+      "Dept_A": 91,
+      "Dept_B": 92,
+      "Pearson_Corr": 0.965309549604275
+    },
+    {
+      "Dept_A": 81,
+      "Dept_B": 92,
+      "Pearson_Corr": 0.9598238177518256
+    },
+    {
+      "Dept_A": 2,
+      "Dept_B": 13,
+      "Pearson_Corr": 0.9565894389353178
+    },
+    {
+      "Dept_A": 81,
+      "Dept_B": 90,
+      "Pearson_Corr": 0.9485137286234068
+    },
+    {
+      "Dept_A": 93,
+      "Dept_B": 97,
+      "Pearson_Corr": 0.9481849107655638
+    },
+    {
+      "Dept_A": 81,
+      "Dept_B": 95,
+      "Pearson_Corr": 0.947331950643723
+    },
+    {
+      "Dept_A": 92,
+      "Dept_B": 95,
+      "Pearson_Corr": 0.943918995828313
+    }
+  ],
+  "top_10_negative_pairs": [
+    {
+      "Dept_A": 16,
+      "Dept_B": 18,
+      "Pearson_Corr": -0.18425326063994832
+    },
+    {
+      "Dept_A": 19,
+      "Dept_B": 80,
+      "Pearson_Corr": -0.15375732896072125
+    },
+    {
+      "Dept_A": 19,
+      "Dept_B": 83,
+      "Pearson_Corr": -0.14323889735418388
+    },
+    {
+      "Dept_A": 18,
+      "Dept_B": 56,
+      "Pearson_Corr": -0.09635166941027411
+    },
+    {
+      "Dept_A": 3,
+      "Dept_B": 56,
+      "Pearson_Corr": -0.07384016773611098
+    },
+    {
+      "Dept_A": 41,
+      "Dept_B": 56,
+      "Pearson_Corr": -0.07195074040717575
+    },
+    {
+      "Dept_A": 55,
+      "Dept_B": 56,
+      "Pearson_Corr": -0.06801298915376278
+    },
+    {
+      "Dept_A": 31,
+      "Dept_B": 56,
+      "Pearson_Corr": -0.06750054300543856
+    },
+    {
+      "Dept_A": 16,
+      "Dept_B": 59,
+      "Pearson_Corr": -0.06057950648489397
+    },
+    {
+      "Dept_A": 24,
+      "Dept_B": 56,
+      "Pearson_Corr": -0.05240155982018734
+    }
+  ]
+}

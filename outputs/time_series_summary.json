@@ -1,0 +1,30 @@
+{
+  "total_weeks": 143,
+  "peak_week_date": "2010-12-24",
+  "peak_week_sales": 80931415.6,
+  "lowest_week_date": "2011-01-28",
+  "lowest_week_sales": 39599852.99,
+  "peak_avg_month": 12,
+  "lowest_avg_month": 1,
+  "yearly_summary": [
+    {
+      "Year": 2010,
+      "Total_Sales": 2288886120.41,
+      "Avg_Weekly_Sales": 47685127.508541666,
+      "Weeks": 48
+    },
+    {
+      "Year": 2011,
+      "Total_Sales": 2448200007.35,
+      "Avg_Weekly_Sales": 47080769.37211538,
+      "Weeks": 52
+    },
+    {
+      "Year": 2012,
+      "Total_Sales": 2000132859.35,
+      "Avg_Weekly_Sales": 46514717.659302324,
+      "Weeks": 43
+    }
+  ],
+  "seasonal_amplitude_dollars": 39269747.96254807
+}

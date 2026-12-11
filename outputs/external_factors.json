@@ -1,0 +1,85 @@
+{
+  "causation_disclaimer": "Observed correlations indicate statistical association, not causal impact. Macroeconomic variables vary across regions and time, and markdowns are often scheduled during peak seasonal periods.",
+  "factor_correlations": [
+    {
+      "factor": "Temperature",
+      "pearson_r": -0.06381001317946956,
+      "pearson_p": 3.0076476258333467e-07,
+      "spearman_rho": -0.07096224677218743,
+      "spearman_p": 1.2082337249179883e-08
+    },
+    {
+      "factor": "Fuel_Price",
+      "pearson_r": 0.009463786314475142,
+      "pearson_p": 0.44782874894858277,
+      "spearman_rho": 0.02547081043089804,
+      "spearman_p": 0.04103625630404875
+    },
+    {
+      "factor": "CPI",
+      "pearson_r": -0.07263416204017624,
+      "pearson_p": 5.4382926121768954e-09,
+      "spearman_rho": -0.05504003807440306,
+      "spearman_p": 9.974859594060113e-06
+    },
+    {
+      "factor": "Unemployment",
+      "pearson_r": -0.10617608965795423,
+      "pearson_p": 1.3448365210234722e-17,
+      "spearman_rho": -0.06235377866323919,
+      "spearman_p": 5.562381891361678e-07
+    },
+    {
+      "factor": "MarkDown1",
+      "pearson_r": 0.17910716662217283,
+      "pearson_p": 1.5708127219387372e-47,
+      "spearman_rho": 0.11196431277113492,
+      "spearman_p": 2.0947568963175956e-19
+    },
+    {
+      "factor": "MarkDown2",
+      "pearson_r": 0.08015658630415441,
+      "pearson_p": 1.2014386867202675e-10,
+      "spearman_rho": 0.12539190191830493,
+      "spearman_p": 5.7154584423706935e-24
+    },
+    {
+      "factor": "MarkDown3",
+      "pearson_r": 0.12028874331567678,
+      "pearson_p": 3.572364222240069e-22,
+      "spearman_rho": 0.1432373195044713,
+      "spearman_p": 7.588113972810268e-31
+    },
+    {
+      "factor": "MarkDown4",
+      "pearson_r": 0.13919492825484694,
+      "pearson_p": 3.308954894544445e-29,
+      "spearman_rho": 0.1915890760605255,
+      "spearman_p": 2.9744566401819975e-54
+    },
+    {
+      "factor": "MarkDown5",
+      "pearson_r": 0.17327260881931564,
+      "pearson_p": 1.4942436210588778e-44,
+      "spearman_rho": 0.1148279182504391,
+      "spearman_p": 2.4625439308029077e-20
+    },
+    {
+      "factor": "Total_MarkDown",
+      "pearson_r": 0.23194489689189962,
+      "pearson_p": 2.4132438964020205e-79,
+      "spearman_rho": 0.1200183187374987,
+      "spearman_p": 4.426096849707472e-22
+    },
+    {
+      "factor": "Size",
+      "pearson_r": 0.8104684946513723,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.8365322397957107,
+      "spearman_p": 0.0
+    }
+  ],
+  "markdown_active_mean_sales": 1067415.1513725491,
+  "markdown_inactive_mean_sales": 1035628.3127318841,
+  "markdown_mann_whitney_p": 0.04121316039375463
+}

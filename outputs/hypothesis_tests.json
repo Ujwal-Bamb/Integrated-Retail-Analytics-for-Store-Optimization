@@ -1,0 +1,36 @@
+{
+  "hypothesis_1_holiday_vs_nonholiday": {
+    "null_hypothesis": "Store weekly sales have the same distribution in holiday and non-holiday weeks.",
+    "alt_hypothesis": "Store weekly sales differ between holiday and non-holiday weeks.",
+    "holiday_mean": 1122887.8923555557,
+    "holiday_median": 1018538.04,
+    "non_holiday_mean": 1041256.3802088555,
+    "non_holiday_median": 956211.2,
+    "mann_whitney_u": 1431297.0,
+    "mann_whitney_p": 0.02589203255601349,
+    "welch_t_stat": 2.6800720209265423,
+    "welch_t_p": 0.007601552012134142,
+    "reject_null_at_0_05": true
+  },
+  "hypothesis_2_store_type_sales": {
+    "null_hypothesis": "Store Types A, B, and C have the same weekly sales distribution.",
+    "alt_hypothesis": "At least one Store Type differs in weekly sales distribution.",
+    "mean_A": 1376673.465591227,
+    "mean_B": 822994.9554997945,
+    "mean_C": 472614.83396270394,
+    "kruskal_h_stat": 2541.583762083883,
+    "kruskal_p": 0.0,
+    "anova_f_stat": 1844.6145123176577,
+    "anova_p": 0.0,
+    "reject_null_at_0_05": true
+  },
+  "hypothesis_3_size_vs_sales": {
+    "null_hypothesis": "There is no correlation between store size and average weekly sales.",
+    "alt_hypothesis": "Store size is significantly correlated with average weekly sales.",
+    "pearson_r": 0.8461612451718925,
+    "pearson_p": 2.5014254193921655e-13,
+    "spearman_rho": 0.8452440159429083,
+    "spearman_p": 2.8151185986466375e-13,
+    "reject_null_at_0_05": true
+  }
+}

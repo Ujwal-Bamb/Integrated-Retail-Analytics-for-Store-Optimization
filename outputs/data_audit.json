@@ -1,0 +1,55 @@
+{
+  "sales_shape": [
+    421570,
+    5
+  ],
+  "features_shape": [
+    8190,
+    12
+  ],
+  "stores_shape": [
+    45,
+    3
+  ],
+  "sales_date_min": "2010-02-05",
+  "sales_date_max": "2012-10-26",
+  "sales_unique_dates": 143,
+  "features_date_min": "2010-02-05",
+  "features_date_max": "2013-07-26",
+  "features_unique_dates": 182,
+  "sales_exact_duplicates": 0,
+  "sales_key_duplicates": 0,
+  "features_key_duplicates": 0,
+  "stores_key_duplicates": 0,
+  "negative_weekly_sales_count": 1285,
+  "zero_weekly_sales_count": 73,
+  "features_missing_before_merge": {
+    "Store": 0,
+    "Date": 0,
+    "Temperature": 0,
+    "Fuel_Price": 0,
+    "MarkDown1": 4158,
+    "MarkDown2": 5269,
+    "MarkDown3": 4577,
+    "MarkDown4": 4726,
+    "MarkDown5": 4140,
+    "CPI": 585,
+    "Unemployment": 585,
+    "IsHoliday": 0
+  },
+  "merged_shape": [
+    421570,
+    20
+  ],
+  "holiday_mismatch_on_merge": 0,
+  "missing_after_merge_before_imputation": {
+    "MarkDown1": 270889,
+    "MarkDown2": 310322,
+    "MarkDown3": 284479,
+    "MarkDown4": 286603,
+    "MarkDown5": 270138
+  },
+  "missing_after_cleaning": 0,
+  "negative_markdown_rows": 1568,
+  "processed_file": "C:\\Almabetter\\Projects\\Integrated Retail Analytics for Store Optimization\\data\\processed\\merged_retail_data.parquet"
+}

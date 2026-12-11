@@ -1,0 +1,62 @@
+{
+  "best_k": 2,
+  "best_silhouette": 0.47680501603376024,
+  "k_evaluation": [
+    {
+      "k": 2,
+      "inertia": 148.1554616724291,
+      "silhouette": 0.47680501603376024
+    },
+    {
+      "k": 3,
+      "inertia": 101.80703284356211,
+      "silhouette": 0.35268251876020046
+    },
+    {
+      "k": 4,
+      "inertia": 81.11440414755573,
+      "silhouette": 0.3238964224346984
+    },
+    {
+      "k": 5,
+      "inertia": 68.32215233719128,
+      "silhouette": 0.33825252824974295
+    },
+    {
+      "k": 6,
+      "inertia": 57.4496571195984,
+      "silhouette": 0.32079525927169533
+    }
+  ],
+  "cluster_profiles": [
+    {
+      "Cluster": 0,
+      "Segment_Name": "Tier 1: High-Volume Flagship Stores",
+      "Store_Count": 36,
+      "Avg_Size": 152852.77777777778,
+      "Avg_Weekly_Sales": 1201157.0100174826,
+      "Avg_Sales_Per_SqFt": 7.929489567948959,
+      "Avg_Holiday_Lift": 1.0910373533813682,
+      "Avg_CV": 0.14322403532012334,
+      "Types": {
+        "A": 20,
+        "B": 16
+      }
+    },
+    {
+      "Cluster": 1,
+      "Segment_Name": "Tier 2: Mid-Size Steady Performers",
+      "Store_Count": 9,
+      "Avg_Size": 40026.88888888889,
+      "Avg_Weekly_Sales": 430196.34773892775,
+      "Avg_Sales_Per_SqFt": 10.736315586524158,
+      "Avg_Holiday_Lift": 1.005753348729699,
+      "Avg_CV": 0.09018539389511314,
+      "Types": {
+        "C": 6,
+        "A": 2,
+        "B": 1
+      }
+    }
+  ]
+}

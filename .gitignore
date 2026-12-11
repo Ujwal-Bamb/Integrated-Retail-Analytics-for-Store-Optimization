@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large processed / raw data files (keep small summary outputs tracked)
+data/processed/*.parquet
+data/processed/*.csv
+Retail Datsets/
+Retail Datasets/
+
+# Environment / secrets
+.env
+*.pem
+*.key

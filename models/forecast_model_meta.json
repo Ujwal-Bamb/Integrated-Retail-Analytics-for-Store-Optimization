@@ -1,0 +1,92 @@
+{
+  "best_model": "XGBoost",
+  "feature_cols": [
+    "Store",
+    "Dept",
+    "Size",
+    "Log_Size",
+    "Type_Code",
+    "Is_Type_A",
+    "Is_Type_B",
+    "Is_Type_C",
+    "Year",
+    "Month",
+    "WeekOfYear",
+    "Quarter",
+    "DayOfYear",
+    "Week_Sin",
+    "Week_Cos",
+    "Month_Sin",
+    "Month_Cos",
+    "IsHoliday",
+    "Is_PreHoliday",
+    "Is_SuperBowl",
+    "Is_LaborDay",
+    "Is_Thanksgiving",
+    "Is_Christmas",
+    "Temperature",
+    "Fuel_Price",
+    "CPI",
+    "Unemployment",
+    "MarkDown1",
+    "MarkDown2",
+    "MarkDown3",
+    "MarkDown4",
+    "MarkDown5",
+    "Total_MarkDown",
+    "Has_MarkDown",
+    "Log_Total_MarkDown",
+    "Lag_1",
+    "Lag_2",
+    "Lag_4",
+    "Lag_52",
+    "Roll_Mean_4",
+    "Roll_Std_4",
+    "Roll_Mean_12",
+    "Roll_Mean_52",
+    "Train_SD_Mean",
+    "Train_Store_Mean"
+  ],
+  "split_info": {
+    "train_start": "2010-02-05",
+    "train_end": "2012-01-20",
+    "val_start": "2012-01-27",
+    "val_end": "2012-06-08",
+    "test_start": "2012-06-15",
+    "test_end": "2012-10-26",
+    "train_weeks": 103,
+    "val_weeks": 20,
+    "test_weeks": 20
+  },
+  "best_test_metrics": {
+    "Model": "XGBoost",
+    "Split": "Test",
+    "MAE": 1199.4216617019092,
+    "RMSE": 2547.0072991958823,
+    "WAPE_pct": 7.615280100340912,
+    "sMAPE_pct": 20.84714203991703,
+    "R2": 0.9865381084618945
+  },
+  "tuned_configs": {
+    "ridge_alpha": 100.0,
+    "random_forest": {
+      "n_estimators": 120,
+      "max_depth": 18,
+      "min_samples_leaf": 3
+    },
+    "lightgbm": {
+      "n_estimators": 600,
+      "learning_rate": 0.05,
+      "num_leaves": 127,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    },
+    "xgboost": {
+      "n_estimators": 600,
+      "learning_rate": 0.05,
+      "max_depth": 10,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "total_records": 421570,
+  "total_stores": 45,
+  "total_departments": 81,
+  "date_min": "2010-02-05",
+  "date_max": "2012-10-26",
+  "total_revenue": 6737218987.110001,
+  "mean_dept_weekly_sales": 15981.258123467042,
+  "median_dept_weekly_sales": 7612.03,
+  "mean_store_weekly_sales": 1046964.8775617715,
+  "top_5_stores": [
+    {
+      "Store": 20,
+      "Type": "A",
+      "Size": 203742,
+      "Total_Sales": 301397792.46,
+      "Avg_Weekly_Sales": 2107676.8703496503
+    },
+    {
+      "Store": 4,
+      "Type": "A",
+      "Size": 205863,
+      "Total_Sales": 299543953.38,
+      "Avg_Weekly_Sales": 2094712.9606993007
+    },
+    {
+      "Store": 14,
+      "Type": "A",
+      "Size": 200898,
+      "Total_Sales": 288999911.34,
+      "Avg_Weekly_Sales": 2020978.4009790209
+    },
+    {
+      "Store": 13,
+      "Type": "A",
+      "Size": 219622,
+      "Total_Sales": 286517703.8,
+      "Avg_Weekly_Sales": 2003620.3062937064
+    },
+    {
+      "Store": 2,
+      "Type": "A",
+      "Size": 202307,
+      "Total_Sales": 275382440.98,
+      "Avg_Weekly_Sales": 1925751.3355244757
+    }
+  ],
+  "bottom_5_stores": [
+    {
+      "Store": 33,
+      "Type": "A",
+      "Size": 39690,
+      "Total_Sales": 37160221.96,
+      "Avg_Weekly_Sales": 259861.69202797202
+    },
+    {
+      "Store": 44,
+      "Type": "C",
+      "Size": 39910,
+      "Total_Sales": 43293087.84,
+      "Avg_Weekly_Sales": 302748.86601398606
+    },
+    {
+      "Store": 5,
+      "Type": "B",
+      "Size": 34875,
+      "Total_Sales": 45475688.9,
+      "Avg_Weekly_Sales": 318011.8104895105
+    },
+    {
+      "Store": 36,
+      "Type": "A",
+      "Size": 39910,
+      "Total_Sales": 53412214.97,
+      "Avg_Weekly_Sales": 373511.9927972028
+    },
+    {
+      "Store": 38,
+      "Type": "C",
+      "Size": 39690,
+      "Total_Sales": 55159626.42,
+      "Avg_Weekly_Sales": 385731.6532867133
+    }
+  ],
+  "store_type_summary": [
+    {
+      "index": 0,
+      "Type": "A",
+      "count": 3146,
+      "mean": 1376673.465591227,
+      "median": 1370656.475,
+      "std": 530879.2874515112,
+      "sum": 4331014722.75
+    },
+    {
+      "index": 1,
+      "Type": "B",
+      "count": 2431,
+      "mean": 822994.9554997943,
+      "median": 733037.32,
+      "std": 407994.1649319906,
+      "sum": 2000700736.82
+    },
+    {
+      "index": 2,
+      "Type": "C",
+      "count": 858,
+      "mean": 472614.833962704,
+      "median": 477818.775,
+      "std": 115618.9437045087,
+      "sum": 405503527.54
+    }
+  ],
+  "top_10_depts": [
+    {
+      "index": 73,
+      "Dept": 92,
+      "count": 6435,
+      "mean": 75204.87053146854,
+      "median": 61816.77,
+      "sum": 483943341.87
+    },
+    {
+      "index": 76,
+      "Dept": 95,
+      "count": 6435,
+      "mean": 69824.42308003108,
+      "median": 60774.39,
+      "sum": 449320162.52
+    },
+    {
+      "index": 36,
+      "Dept": 38,
+      "count": 6435,
+      "mean": 61090.61956798757,
+      "median": 57336.65,
+      "sum": 393118136.92
+    },
+    {
+      "index": 60,
+      "Dept": 72,
+      "count": 6046,
+      "mean": 50566.5154168045,
+      "median": 44312.36,
+      "sum": 305725152.21
+    },
+    {
+      "index": 71,
+      "Dept": 90,
+      "count": 6435,
+      "mean": 45232.08448795649,
+      "median": 40535.79,
+      "sum": 291068463.68
+    },
+    {
+      "index": 38,
+      "Dept": 40,
+      "count": 6435,
+      "mean": 44900.70272727273,
+      "median": 42717.87,
+      "sum": 288936022.05
+    },
+    {
+      "index": 1,
+      "Dept": 2,
+      "count": 6435,
+      "mean": 43607.020113442115,
+      "median": 41412.61,
+      "sum": 280611174.43
+    },
+    {
+      "index": 72,
+      "Dept": 91,
+      "count": 6435,
+      "mean": 33687.91075835276,
+      "median": 31033.63,
+      "sum": 216781705.73
+    },
+    {
+      "index": 12,
+      "Dept": 13,
+      "count": 6435,
+      "mean": 30663.802634032632,
+      "median": 27970.82,
+      "sum": 197321569.95
+    },
+    {
+      "index": 7,
+      "Dept": 8,
+      "count": 6435,
+      "mean": 30191.263516705516,
+      "median": 28472.64,
+      "sum": 194280780.73
+    }
+  ],
+  "holiday_summary": [
+    {
+      "index": 0,
+      "Holiday_Name": "Christmas",
+      "count": 90,
+      "mean": 960833.1115555556,
+      "median": 889821.96,
+      "std": 503227.38913269126
+    },
+    {
+      "index": 1,
+      "Holiday_Name": "Labor Day",
+      "count": 135,
+      "mean": 1042427.293925926,
+      "median": 976415.56,
+      "std": 537894.2825376153
+    },
+    {
+      "index": 2,
+      "Holiday_Name": "Non-Holiday",
+      "count": 5985,
+      "mean": 1041256.3802088555,
+      "median": 956211.2,
+      "std": 558957.4361473168
+    },
+    {
+      "index": 3,
+      "Holiday_Name": "Super Bowl",
+      "count": 135,
+      "mean": 1079127.9877037038,
+      "median": 1015654.6,
+      "std": 576945.5634976871
+    },
+    {
+      "index": 4,
+      "Holiday_Name": "Thanksgiving",
+      "count": 90,
+      "mean": 1471273.427777778,
+      "median": 1327536.25,
+      "std": 797247.4968640523
+    }
+  ]
+}
