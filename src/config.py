@@ -5,6 +5,7 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 DATA_RAW_CANDIDATES = [
+    PROJECT_ROOT / "data",
     PROJECT_ROOT / "data" / "raw",
     PROJECT_ROOT / "Retail Datsets",
     PROJECT_ROOT / "Retail Datasets",
