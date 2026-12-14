@@ -2,13 +2,43 @@
 
 End-to-end retail analytics, store segmentation, anomaly detection, and weekly demand forecasting capstone project built on multi-store weekly sales, promotional markdown, and macroeconomic datasets.
 
-## Google Colab Notebook
+## Live Demo & Notebook
 
-> **[OPEN PROJECT NOTEBOOK IN GOOGLE COLAB - LINK WILL BE UPDATED]**
->
-> Colab Link Placeholder: `[INSERT_GOOGLE_COLAB_URL_HERE]` *(Replace this placeholder with your published Google Colab share URL after opening `notebooks/Integrated_Retail_Analytics_Capstone.ipynb` in Colab.)*
+- **Live Streamlit Dashboard:** https://integrated-retail-analytics-for-store-optimization.streamlit.app/
+- **Google Colab Notebook:** https://colab.research.google.com/drive/1HdKD3Y0IJ5ecOfsnkdDYbH6lMfEkpzAW?usp=sharing
+- **GitHub Repository:** https://github.com/Ujwal-Bamb/Integrated-Retail-Analytics-for-Store-Optimization
 
-The notebook is configured to download all three datasets directly from this GitHub repository, so it runs in Google Colab without manual file uploads or Google Drive mounting.
+The Colab notebook downloads all three datasets directly from this GitHub repository, so it runs without manual file uploads or Google Drive mounting.
+
+---
+
+## Project Screenshots
+
+### Notebook & Pipeline Visualizations
+
+| Chain Weekly Sales | Model Comparison (Test RMSE) |
+| :---: | :---: |
+| ![Chain Weekly Sales](visualizations/eda_chain_weekly_sales.png) | ![Model Comparison](visualizations/forecast_model_comparison.png) |
+
+| Actual vs. Predicted (XGBoost) | Store Segmentation (K-Means) |
+| :---: | :---: |
+| ![Actual vs Predicted](visualizations/forecast_actual_vs_pred.png) | ![Store Segmentation](visualizations/store_segmentation.png) |
+
+| Anomaly Detection | Department Co-Movement |
+| :---: | :---: |
+| ![Anomaly Detection](visualizations/anomaly_detection.png) | ![Department Associations](visualizations/dept_associations_heatmap.png) |
+
+### Streamlit Dashboard Screenshots
+
+*Pending manual capture in `visualizations/screenshots/` (not yet committed):*
+1. Executive Dashboard
+2. Sales Trends and EDA
+3. Anomaly Detection
+4. Store Segmentation
+5. Department Associations
+6. Demand Forecasting
+7. External Factors
+8. Business Recommendations
 
 ---
 

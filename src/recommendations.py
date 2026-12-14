@@ -110,3 +110,133 @@ def generate_recommendations(
         json.dump(recs, f, indent=2)
 
     return recs
+
+
+def build_filtered_recommendations(
+    filtered_sw,
+    filtered_anom,
+    filtered_seg,
+    filtered_preds,
+) -> List[Dict[str, str]]:
+    """
+    Generate context-aware findings and recommendations from the currently
+    filtered dashboard data without retraining models or fabricating metrics.
+    """
+    if filtered_sw is None or len(filtered_sw) == 0:
+        return []
+
+    recs: List[Dict[str, str]] = []
+    n_stores = int(filtered_sw["Store"].nunique())
+    n_weeks = int(filtered_sw["Date"].nunique())
+    avg_sw = float(filtered_sw["Weekly_Sales"].mean())
+    total_sales = float(filtered_sw["Weekly_Sales"].sum())
+
+    # 1. Inventory & Demand Planning
+    if filtered_preds is not None and len(filtered_preds) > 0:
+        denom = float(filtered_preds["Weekly_Sales"].abs().sum())
+        wape_str = (
+            f"{100.0 * float(filtered_preds['Abs_Error'].sum()) / denom:.2f}%"
+            if denom > 0
+            else "N/A"
+        )
+        evidence = (
+            f"Filtered selection: {n_stores} store(s), {n_weeks} week(s), "
+            f"avg store-week sales ${avg_sw:,.0f} (total ${total_sales / 1e6:,.2f}M); "
+            f"test-period WAPE on selection: {wape_str}."
+        )
+    else:
+        evidence = (
+            f"Filtered selection: {n_stores} store(s), {n_weeks} week(s), "
+            f"avg store-week sales ${avg_sw:,.0f} (total ${total_sales / 1e6:,.2f}M)."
+        )
+    recs.append(
+        {
+            "area": "Inventory & Demand Planning (Current Selection)",
+            "finding": f"Selected stores average ${avg_sw:,.0f} per store-week across {n_weeks} week(s).",
+            "evidence": evidence,
+            "recommendation": (
+                "Align weekly replenishment quantities to each selected store's recent rolling demand "
+                "and prioritize safety-stock buffers for high-volume departments."
+            ),
+        }
+    )
+
+    # 2. Holiday & Seasonal Staffing
+    hol = filtered_sw.loc[filtered_sw["IsHoliday"] == 1, "Weekly_Sales"]
+    non_hol = filtered_sw.loc[filtered_sw["IsHoliday"] == 0, "Weekly_Sales"]
+    if len(hol) > 0 and len(non_hol) > 0 and float(non_hol.mean()) > 0:
+        lift_pct = (float(hol.mean()) / float(non_hol.mean()) - 1.0) * 100.0
+        recs.append(
+            {
+                "area": "Holiday & Seasonal Staffing (Current Selection)",
+                "finding": (
+                    f"Holiday weeks in this selection average ${float(hol.mean()):,.0f} vs. "
+                    f"${float(non_hol.mean()):,.0f} in non-holiday weeks ({lift_pct:+.2f}%)."
+                ),
+                "evidence": f"{len(hol)} holiday store-week(s) vs. {len(non_hol)} non-holiday store-week(s).",
+                "recommendation": (
+                    "Scale temporary staffing and pre-stage seasonal inventory ahead of holiday peaks "
+                    if lift_pct > 2.0
+                    else "Maintain steady baseline staffing, as selected stores show minimal holiday sales lift."
+                ),
+            }
+        )
+
+    # 3. Store Tiering & Format Strategy
+    if filtered_seg is not None and len(filtered_seg) > 0:
+        top_seg = filtered_seg["Segment_Name"].value_counts().idxmax()
+        avg_sqft = float(filtered_seg["Sales_Per_SqFt"].mean())
+        recs.append(
+            {
+                "area": "Store Tiering & Format Strategy (Current Selection)",
+                "finding": (
+                    f"Dominant segment in selection: {top_seg} "
+                    f"(mean sales density ${avg_sqft:.2f}/sq. ft.)."
+                ),
+                "evidence": f"{len(filtered_seg)} store(s) represented in segmentation profile.",
+                "recommendation": (
+                    "Tailor assortment depth and promotional budgets to the selected tier's space productivity "
+                    "rather than using uniform chain-wide allocations."
+                ),
+            }
+        )
+
+    # 4. Anomaly Monitoring
+    if filtered_anom is not None and len(filtered_anom) > 0:
+        flagged = filtered_anom[filtered_anom["Is_Anomaly"]]
+        anom_rate = 100.0 * len(flagged) / len(filtered_anom)
+        drops = int((flagged["Anomaly_Category"] == "Unusual Sales Drop").sum())
+        recs.append(
+            {
+                "area": "Anomaly Monitoring (Current Selection)",
+                "finding": (
+                    f"{len(flagged)} anomalous store-week(s) flagged ({anom_rate:.2f}% of selection), "
+                    f"including {drops} unusual sales drop(s)."
+                ),
+                "evidence": f"Evaluated {len(filtered_anom)} store-week(s) in current filter.",
+                "recommendation": (
+                    "Investigate flagged unusual drops for stockouts or POS reporting issues, while treating "
+                    "holiday spikes as expected seasonal demand."
+                ),
+            }
+        )
+
+    # 5. Promotional & Markdown Tracking
+    md_on = filtered_sw.loc[filtered_sw["Has_MarkDown"] == 1, "Weekly_Sales"]
+    md_off = filtered_sw.loc[filtered_sw["Has_MarkDown"] == 0, "Weekly_Sales"]
+    if len(md_on) > 0 and len(md_off) > 0:
+        recs.append(
+            {
+                "area": "Promotional & Markdown Tracking (Current Selection)",
+                "finding": (
+                    f"Markdown-active weeks average ${float(md_on.mean()):,.0f} vs. "
+                    f"${float(md_off.mean()):,.0f} without recorded markdowns."
+                ),
+                "evidence": f"{len(md_on)} markdown-active vs. {len(md_off)} inactive store-week(s).",
+                "recommendation": (
+                    "Use controlled store-level A/B tests to isolate true markdown ROI from seasonal timing."
+                ),
+            }
+        )
+
+    return recs

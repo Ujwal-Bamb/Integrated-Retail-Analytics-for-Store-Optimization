@@ -15,6 +15,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.config import MODELS_DIR, OUTPUTS_DIR, VIZ_DIR
+from src.recommendations import build_filtered_recommendations
 
 st.set_page_config(
     page_title="Integrated Retail Analytics",
@@ -263,6 +264,48 @@ def main():
     # 8. Business Recommendations
     elif page == "8. Business Recommendations":
         st.title("Actionable Business Recommendations")
+
+        st.header("A. Recommendations for Current Selection")
+        st.caption(
+            f"Active Filters — Store Types: {', '.join(sel_types) if sel_types else 'None'} | "
+            f"Stores: {len(active_stores)} selected | "
+            f"Date Range: {d_start.date()} to {d_end.date()}"
+        )
+
+        filtered_anom = sw_anom[
+            (sw_anom["Store"].isin(active_stores))
+            & (sw_anom["Date"] >= d_start)
+            & (sw_anom["Date"] <= d_end)
+        ]
+        filtered_seg = store_seg[store_seg["Store"].isin(active_stores)]
+        filtered_preds = preds_df[
+            (preds_df["Store"].isin(active_stores))
+            & (preds_df["Date"] >= d_start)
+            & (preds_df["Date"] <= d_end)
+        ]
+
+        dyn_recs = build_filtered_recommendations(
+            filtered_sw, filtered_anom, filtered_seg, filtered_preds
+        )
+        if not dyn_recs:
+            st.info(
+                "No records match the current Store Type, Store ID, and Date Range filters. "
+                "Adjust the sidebar filters to generate selection-specific recommendations."
+            )
+        else:
+            for rec in dyn_recs:
+                with st.container(border=True):
+                    st.subheader(rec["area"])
+                    st.markdown(f"**Observed Finding:** {rec['finding']}")
+                    st.markdown(f"**Supporting Evidence:** {rec['evidence']}")
+                    st.markdown(f"**Recommended Action:** {rec['recommendation']}")
+
+        st.divider()
+        st.header("B. Overall Chain-Wide Recommendations (Full Dataset)")
+        st.caption(
+            "These six recommendations are derived from the full 45-store, 143-week dataset "
+            "and full-dataset test evaluation."
+        )
         for rec in recs:
             with st.container(border=True):
                 st.subheader(rec["area"])
